@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "07 - Contoso Clean Analytics",
+    "description": "Portfolio Hub [Executive & Commerce]"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "099473d8-556c-befd-4976-a6d9b5167d96"
+  }
+}

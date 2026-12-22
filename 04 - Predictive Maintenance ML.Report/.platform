@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "04 - Predictive Maintenance ML",
+    "description": "Portfolio Hub [Advanced Analytics & ML]"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "5d00731e-4f28-9ddc-4b33-873b761d8cea"
+  }
+}

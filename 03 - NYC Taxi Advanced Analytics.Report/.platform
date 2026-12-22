@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "03 - NYC Taxi Advanced Analytics",
+    "description": "Portfolio Hub [Advanced Analytics & ML]"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "394ee7e1-5709-8297-43ad-bd0edaa38e9e"
+  }
+}

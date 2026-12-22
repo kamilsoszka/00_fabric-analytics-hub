@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "01 - Global Sales Performance",
+    "description": "Portfolio Hub [Executive & Commerce]"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "56926e71-2cae-9178-4ba3-a1dacdd4c002"
+  }
+}

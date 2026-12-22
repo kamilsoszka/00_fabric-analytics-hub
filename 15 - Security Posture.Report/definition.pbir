@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definitionProperties/2.0.0/schema.json",
+  "version": "4.0",
+  "datasetReference": {
+    "byConnection": {
+      "connectionString": "Data Source=powerbi://api.powerbi.com/v1.0/myorg/15_fabric-security-compliance-engine;initial catalog=sm_security_posture;integrated security=ClaimsToken;semanticmodelid=c1b08ed2-7fd6-49bf-8040-6d2abda7d724"
+    }
+  }
+}

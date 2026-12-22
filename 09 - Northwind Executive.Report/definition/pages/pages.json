@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.0.0/schema.json",
+  "pageOrder": [
+    "pg_nw_executive",
+    "pg_nw_customers_supply",
+    "pg_nw_logistics_team"
+  ],
+  "activePageName": "pg_nw_executive"
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definitionProperties/2.0.0/schema.json",
+  "version": "4.0",
+  "datasetReference": {
+    "byConnection": {
+      "connectionString": "Data Source=powerbi://api.powerbi.com/v1.0/myorg/05_power-bi-lab;initial catalog=\"Workday Monitor\";integrated security=ClaimsToken;semanticmodelid=15af17aa-7e50-42b8-bf5d-2e66eee3efda"
+    }
+  }
+}

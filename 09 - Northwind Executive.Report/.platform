@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "09 - Northwind Executive",
+    "description": "Portfolio Hub [Executive & Commerce]"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "6eb4f464-5fe9-8858-4883-68fce0867f4d"
+  }
+}

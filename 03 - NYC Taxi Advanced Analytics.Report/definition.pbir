@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definitionProperties/2.0.0/schema.json",
+  "version": "4.0",
+  "datasetReference": {
+    "byConnection": {
+      "connectionString": "Data Source=powerbi://api.powerbi.com/v1.0/myorg/03_fabric-nyc-taxi-advanced-analytics;initial catalog=\"NYC Taxi Analytics\";integrated security=ClaimsToken;semanticmodelid=f49d35b2-acb6-46bf-a118-6d8e0aa8a244"
+    }
+  }
+}

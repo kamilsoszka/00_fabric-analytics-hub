@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definitionProperties/2.0.0/schema.json",
+  "version": "4.0",
+  "datasetReference": {
+    "byConnection": {
+      "connectionString": "Data Source=powerbi://api.powerbi.com/v1.0/myorg/06_fabric-commerce-project;initial catalog=CommerceSemanticModel;integrated security=ClaimsToken;semanticmodelid=99e21737-c70c-4b1a-bf49-f453b47d3a11"
+    }
+  }
+}

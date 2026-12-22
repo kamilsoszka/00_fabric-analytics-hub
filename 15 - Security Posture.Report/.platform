@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "15 - Security Posture",
+    "description": "Portfolio Hub [Governance & Security]"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "5e8ab1a8-b63b-8a37-42e8-7e358df189ec"
+  }
+}

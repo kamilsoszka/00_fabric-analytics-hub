@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definitionProperties/2.0.0/schema.json",
+  "version": "4.0",
+  "datasetReference": {
+    "byConnection": {
+      "connectionString": "Data Source=powerbi://api.powerbi.com/v1.0/myorg/07_Contoso-Clean-Analytics;initial catalog=\"Contoso Clean Sales Model\";integrated security=ClaimsToken;semanticmodelid=522026d0-b57f-4eba-ae68-542db57bf6c1"
+    }
+  }
+}

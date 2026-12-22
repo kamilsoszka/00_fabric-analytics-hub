@@ -1,0 +1,76 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "8249e2cf5640f1b846ab",
+  "displayName": "Time Intelligence & Matrix",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#F4F7FB'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "497f189d38770aa5da83",
+      "target": "113b84d29988587650f7",
+      "type": "NoFilter"
+    },
+    {
+      "source": "497f189d38770aa5da83",
+      "target": "64ae9410b35a8cb8fa23",
+      "type": "NoFilter"
+    },
+    {
+      "source": "497f189d38770aa5da83",
+      "target": "cc81e8c439612632789b",
+      "type": "NoFilter"
+    },
+    {
+      "source": "497f189d38770aa5da83",
+      "target": "25aa9b918732407ed07a",
+      "type": "NoFilter"
+    },
+    {
+      "source": "7a7fc86add9cb4597d1b",
+      "target": "113b84d29988587650f7",
+      "type": "NoFilter"
+    },
+    {
+      "source": "7a7fc86add9cb4597d1b",
+      "target": "64ae9410b35a8cb8fa23",
+      "type": "NoFilter"
+    },
+    {
+      "source": "7a7fc86add9cb4597d1b",
+      "target": "cc81e8c439612632789b",
+      "type": "NoFilter"
+    },
+    {
+      "source": "7a7fc86add9cb4597d1b",
+      "target": "25aa9b918732407ed07a",
+      "type": "NoFilter"
+    }
+  ]
+}

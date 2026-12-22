@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definitionProperties/2.0.0/schema.json",
+  "version": "4.0",
+  "datasetReference": {
+    "byConnection": {
+      "connectionString": "Data Source=powerbi://api.powerbi.com/v1.0/myorg/02_ws_contoso_commerce_shortcut_dev;initial catalog=02_sm_contoso_commerce;integrated security=ClaimsToken;semanticmodelid=08900fe2-85e6-45fe-9f47-6024db1ae868"
+    }
+  }
+}

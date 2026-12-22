@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definitionProperties/2.0.0/schema.json",
+  "version": "4.0",
+  "datasetReference": {
+    "byConnection": {
+      "connectionString": "Data Source=powerbi://api.powerbi.com/v1.0/myorg/01_sales-records-fabric-analytics;initial catalog=\"Sales Records Model\";integrated security=ClaimsToken;semanticmodelid=2d822127-0034-4c8d-8b6f-62c3fca374a9"
+    }
+  }
+}

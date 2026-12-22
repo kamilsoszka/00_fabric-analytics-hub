@@ -1,0 +1,84 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/orgappaudience/definition/orgAppAudienceDefinition/1.0.0/schema.json",
+  "settings": {
+    "hasAccessToHiddenContent": false,
+    "tabOrder": 0
+  },
+  "parentAppId": "6d4656d7-038e-a2ab-4546-4f6d15542614",
+  "elementReferences": [
+    {
+      "elementId": "5989a304-8044-5814-9a88-69c4f4b719cd"
+    },
+    {
+      "elementId": "c071efb4-2fc6-57c7-9ee9-772b5b7f7c02",
+      "itemType": "Report",
+      "itemLogicalId": "56926e71-2cae-9178-4ba3-a1dacdd4c002"
+    },
+    {
+      "elementId": "1fd98098-6d45-5bef-9bb4-45a12ae0dd52",
+      "itemType": "Report",
+      "itemLogicalId": "7336b731-511e-a248-49b8-809ee5e9f93d"
+    },
+    {
+      "elementId": "5e37ae3b-a6ac-5685-865f-c97eed140e19",
+      "itemType": "Report",
+      "itemLogicalId": "268f805c-e831-9819-4998-bee1e1a261e1"
+    },
+    {
+      "elementId": "3ba26b8b-f4c6-5fbe-8b89-b0c53af0ea47",
+      "itemType": "Report",
+      "itemLogicalId": "099473d8-556c-befd-4976-a6d9b5167d96"
+    },
+    {
+      "elementId": "3abb102c-a807-5a19-a280-82a0edd214e1",
+      "itemType": "Report",
+      "itemLogicalId": "6eb4f464-5fe9-8858-4883-68fce0867f4d"
+    },
+    {
+      "elementId": "b91ec685-e17f-5a73-9fe0-fcbb86dd7b7f",
+      "itemType": "Report",
+      "itemLogicalId": "c3220aa8-13ba-b868-4c02-d5a1c7f5afce"
+    },
+    {
+      "elementId": "edbdf50c-4790-5552-b686-5a02c5a60223",
+      "itemType": "Report",
+      "itemLogicalId": "a77f86b6-1f17-b587-46c6-10f254f2dc7e"
+    },
+    {
+      "elementId": "5cf0aee9-0efc-5fb1-8509-c57e8f0da817",
+      "itemType": "Report",
+      "itemLogicalId": "394ee7e1-5709-8297-43ad-bd0edaa38e9e"
+    },
+    {
+      "elementId": "7c513ae0-746c-5643-810c-833f4fb5cc6c",
+      "itemType": "Report",
+      "itemLogicalId": "5d00731e-4f28-9ddc-4b33-873b761d8cea"
+    },
+    {
+      "elementId": "57abbf21-e9cb-582a-8b68-a5ff203bd902",
+      "itemType": "Report",
+      "itemLogicalId": "5e8ab1a8-b63b-8a37-42e8-7e358df189ec"
+    },
+    {
+      "elementId": "c02969bc-db27-575d-9602-cab1efaea7bf",
+      "itemType": "Report",
+      "itemLogicalId": "6df17cf0-5879-a64c-49ad-af83ef97d41a"
+    },
+    {
+      "elementId": "cefe6589-cfc0-53cc-a78c-1a94b95ebb4a",
+      "itemType": "Report",
+      "itemLogicalId": "b7b86a6c-1d76-bc71-4be4-250f76639ded"
+    },
+    {
+      "elementId": "6836e53c-9eb4-5e32-82ae-60da8dc155de",
+      "itemType": "Report",
+      "itemLogicalId": "52bff1cf-b8ed-a3eb-4601-60f376b7b427"
+    },
+    {
+      "elementId": "3e08dc9f-19ad-51b3-8fe0-ea4b19dd524b"
+    },
+    {
+      "elementId": "da053270-ed6f-51a6-a8ec-167749cf9e6c"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definitionProperties/2.0.0/schema.json",
+  "version": "4.0",
+  "datasetReference": {
+    "byConnection": {
+      "connectionString": "Data Source=powerbi://api.powerbi.com/v1.0/myorg/05_power-bi-lab;initial catalog=\"Professional Profile\";integrated security=ClaimsToken;semanticmodelid=523f7df7-c700-4f8e-9f2e-c4e96af1223c"
+    }
+  }
+}

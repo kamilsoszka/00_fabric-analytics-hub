@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "16 - BI Analytics PBIR Suite",
+    "description": "Portfolio Hub [Advanced Analytics & ML]"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "a77f86b6-1f17-b587-46c6-10f254f2dc7e"
+  }
+}

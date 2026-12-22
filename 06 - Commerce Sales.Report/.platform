@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "06 - Commerce Sales",
+    "description": "Portfolio Hub [Executive & Commerce]"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "268f805c-e831-9819-4998-bee1e1a261e1"
+  }
+}

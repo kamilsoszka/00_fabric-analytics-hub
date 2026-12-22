@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "01 - Semantic Model Health",
+    "description": "Portfolio Hub [Governance & Security]"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "6df17cf0-5879-a64c-49ad-af83ef97d41a"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "05 - Professional Profile",
+    "description": "Portfolio Hub [Personal Lab]"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "52bff1cf-b8ed-a3eb-4601-60f376b7b427"
+  }
+}
