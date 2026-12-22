@@ -36,20 +36,29 @@ def test_thin_reports_valid_and_rebound() -> None:
 
 def test_org_app_and_audience_definitions() -> None:
     org_apps = [p for p in ROOT.iterdir() if p.is_dir() and p.suffix.lower() == ".orgapp"]
-    audiences = [
-        p for p in ROOT.iterdir() if p.is_dir() and p.suffix.lower() == ".orgappaudience"
-    ]
     assert len(org_apps) >= 1, "Missing OrgApp item directory."
-    assert len(audiences) >= 1, "Missing OrgAppAudience item directory."
 
-    app_def = _load_json(org_apps[0] / "definition.json")
+    app_dir = org_apps[0]
+    app_def = _load_json(app_dir / "definition.json")
     elements = app_def.get("elements", [])
     assert any(e.get("elementType") == "overview" for e in elements), "Missing overview element."
     sections = [e for e in elements if e.get("elementType") == "section"]
     assert len(sections) >= 3, "Expected >= 3 navigation sections in OrgApp."
 
+    # Fabric Git layout: <App>.OrgApp/.children/<Audience>.OrgAppAudience/
+    children_dir = app_dir / ".children"
+    audiences = [
+        p
+        for p in (children_dir.iterdir() if children_dir.is_dir() else ROOT.rglob("*"))
+        if p.is_dir() and p.suffix.lower() == ".orgappaudience"
+    ]
+    assert len(audiences) >= 1, "Missing OrgAppAudience item directory inside .children/."
+
     aud_def = _load_json(audiences[0] / "definition.json")
-    assert aud_def.get("parentAppId"), "OrgAppAudience missing parentAppId."
+    parent_logical_id = _load_json(app_dir / ".platform")["config"]["logicalId"]
+    assert aud_def.get("parentAppId") == parent_logical_id, (
+        "OrgAppAudience parentAppId does not match OrgApp logicalId."
+    )
     refs = aud_def.get("elementReferences", [])
     assert len(refs) >= 10, f"Expected >= 10 elementReferences, found {len(refs)}"
 
